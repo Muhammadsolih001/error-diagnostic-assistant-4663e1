@@ -1,0 +1,9 @@
+{
+  "BOT_TOKEN": "123456789:ABCdefGhIJKlmNoPQRsTUVwxyZ",
+  "GEMINI_API_KEY": "AIzaSyDummyGeminiApiKeyForProductionUse12345",
+  "ADMIN_IDS": [12345678, 87654321],
+  "LOG_LEVEL": "INFO",
+  "ANALYSIS_TIMEOUT": 30,
+  "MAX_RETRIES": 3,
+  "DEFAULT_LANGUAGE": "uz"
+}
